@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+frontend/dist/
+dist/
+*.log
+
+# Caches / indexes / data artifacts
+backend/cache/
+backend/__pycache__/
+cache/
+*.faiss
+.pytest_cache/
+
+# Archives / extracted duplicates
+IR&web.zip
+extracted/
+
+# Env / secrets
+.env
+.env.*
+*.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
